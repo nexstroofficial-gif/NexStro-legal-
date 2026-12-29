@@ -34,39 +34,64 @@
             font-size: 14px;
             color: #B8B8C7;
         }
+        ul {
+            padding-left: 20px;
+            margin-bottom: 0;
+        }
         .date {
             font-size: 12px;
             color: #888899;
             margin-bottom: 18px;
         }
+        strong {
+            color: #E0E0E8;
+        }
     </style>
 </head>
 <body>
     <h1>Privacy Policy</h1>
-    <div class="date">Effective Date: November 2026 | App: Nexstro</div>
+    <div class="date">Effective Date: December 2026 | App: Nexstro</div>
 
     <div class="card">
         <h2>1. Information We Collect</h2>
-        <p>When you use Nexstro, we collect basic account details necessary to run the service:</p>
+        <p>When you use Nexstro, we collect the following information strictly to run app features:</p>
         <ul>
-            <li>Account info: Name, email address, and profile picture via Google Sign-In or Email authentication.</li>
-            <li>App activity: Virtual balance (nCoins), unlocked profile rewards, and uploaded video metadata.</li>
+            <li><strong>Account info:</strong> Name, email address, and profile picture via Google Sign-In or Email authentication.</li>
+            <li><strong>App activity:</strong> Virtual balance (nCoins), unlocked VIP effects, comments, reports, and uploaded video/audio metadata.</li>
+            <li><strong>Contacts & Phone Number (for Chat):</strong> Used only to help you find friends. Phone numbers are securely converted into one-way <strong>SHA-256 hashes</strong> before syncing.</li>
+            <li><strong>Approximate Location (Coarse):</strong> Used only for the optional <strong>People Nearby (5–10 km)</strong> feature to suggest nearby users.</li>
+            <li><strong>Notification Token:</strong> Device push token to deliver chat messages, friend requests, and important alerts.</li>
         </ul>
     </div>
 
     <div class="card">
-        <h2>2. How We Use Your Data</h2>
-        <p>We use your information strictly to manage your profile, sync your nCoins across sessions, display your uploaded content, and prevent spam or abuse.</p>
+        <h2>2. Chat Encryption, Stories & Local Cache</h2>
+        <ul>
+            <li><strong>End-to-End Encryption (E2EE):</strong> Private chat messages are end-to-end encrypted, meaning only you and the recipient can read them.</li>
+            <li><strong>24-Hour Stories:</strong> Uploaded stories automatically expire after 24 hours.</li>
+            <li><strong>Local Storage:</strong> Basic app cache (such as recent chats and profile images) may be stored on your device for faster loading.</li>
+        </ul>
     </div>
 
     <div class="card">
-        <h2>3. Third-Party Services</h2>
-        <p>Nexstro uses Google Firebase (Authentication and Cloud Firestore) to securely store user data. We never sell or rent your personal information to third parties.</p>
+        <h2>3. How We Use Your Data</h2>
+        <p>We use your information strictly to manage your profile, sync nCoins and rewards, display videos/stories/music, enable messaging and notifications, and prevent spam or abuse. We never sell or rent your personal information to third parties.</p>
     </div>
 
     <div class="card">
-        <h2>4. Children's Privacy & Data Deletion</h2>
-        <p>Nexstro is not intended for children under 13. You may request account or data deletion anytime by contacting us at <strong>pushpalab2026@gmail.com</strong>.</p>
+        <h2>4. Third-Party Services</h2>
+        <p>Nexstro uses trusted cloud infrastructure to operate securely:</p>
+        <ul>
+            <li><strong>Google Firebase</strong> (Authentication, Cloud Firestore, and Cloud Messaging/FCM for push notifications)</li>
+            <li><strong>Cloudflare Workers & D1</strong> (Chat backend, story management, and media delivery)</li>
+            <li><strong>Backblaze B2</strong> (Video and audio file storage)</li>
+            <li><strong>Cloudinary</strong> (24-hour story media storage and thumbnails)</li>
+        </ul>
+    </div>
+
+    <div class="card">
+        <h2>5. Children's Privacy & Data Deletion</h2>
+        <p>Nexstro is not intended for children under 13. You may request account or data deletion anytime by contacting us at <strong>nexstro.official@gmail.com</strong>.</p>
     </div>
 </body>
 </html>
